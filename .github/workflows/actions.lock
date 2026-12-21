@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/depup.yml':
         - 'actions/checkout@v7.0.1'
-        - 'chainguard-dev/actions@v1.8.6'
+        - 'chainguard-dev/actions@v1.8.7'
         - 'peter-evans/create-pull-request@v8.1.4'
         - 'reviewdog/action-depup@v1.6.9'
     '.github/workflows/release.yml':
@@ -29,9 +29,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'chainguard-dev/actions@v1.8.6':
-        ref: 'v1.8.6'
-        commit: 'sha1-6c11b2df20bd863e112f1e122e2b2e07248e8464'
+    'chainguard-dev/actions@v1.8.7':
+        ref: 'v1.8.7'
+        commit: 'sha1-eb10cf748eddaeeef43f501a721d60a34ab90e1a'
         owner_id: 87436699
         repo_id: 461955941
     'haya14busa/action-bumpr@v1.11.4':
